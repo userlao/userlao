@@ -15,4 +15,5 @@ GitHub 个人档案 · 持续更新中
 
 ## 档案文件
 
-- [profile.md](profile.md)：基本信息与使用偏好（待补充）
+- [profile.md](profile.md)：完整个人档案（身份职业、沟通与协作偏好、固定规则、数据安全与可迁移性铁律、项目约定、经验教训、AI 协作检查清单）
+- [raw/](raw/)：原始记忆文件快照（SOUL / IDENTITY / USER / MEMORY），供追溯
